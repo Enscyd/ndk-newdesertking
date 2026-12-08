@@ -21,4 +21,7 @@ Homestead.yaml
 Thumbs.db
 
 /app/generated/prisma
-config.bat
+.env
+.env.*
+!.env.example
+/.vscode/
